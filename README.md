@@ -28,6 +28,23 @@ Open-source expression state-machine firmware for building an **interactive desk
 
 ---
 
+## Build & Flash Instructions (Arduino IDE)
+
+1. Install **Arduino IDE 2.x** and add the **ESP32 by Espressif Systems** board package.
+2. Open **Library Manager** and install:
+   - `Adafruit GFX Library`
+   - `Adafruit SSD1306`
+3. Wire the 128x64 I2C OLED (`SDA -> GPIO 21`, `SCL -> GPIO 22`), TTP223 touch sensor (`I/O -> GPIO 14`), and piezo buzzer (`+ -> GPIO 25`) using the pinout table above.
+4. Open `firmware/esp32_desk_companion_eyes.ino`, select **ESP32 Dev Module**, pick your serial port, and click **Upload**.
+
+## Hardware Demo & Firmware Scope
+
+- **Working Prototype Video:** https://aveshtech.in/videos/luffy-prototype-demo/
+- **Direct MP4:** https://aveshtech.in/assets/videos/luffy-prototype-demo.mp4
+- **Scope note:** The open starter sketch in `firmware/esp32_desk_companion_eyes.ino` implements animated OLED eye blinking, gaze shifting, TTP223 touch petting reactions, and piezo buzzer chirps on a standard ESP32 DevKit (`0x3C` I2C SSD1306). The prototype video additionally demonstrates extended features (push-to-talk AI voice Q&A, stopwatch, and Dino runner game) from the full kit build.
+
+---
+
 ## About Avesh Technologies
 
 Engineered and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & R&D electronics lab crafting optical 3D shadow projection lamps, custom 3D printed functional enclosures & decor, and 172 ESP32, Arduino, ESP8266 & Raspberry Pi IoT project kits.
